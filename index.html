@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUBANI DESIGN - Dizajn i Brendshëm Luksoz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="assets/css/style.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="logo-animation uppercase">JUBANI DESIGN</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo " onclick="showPage('home')">
+                <img src="assets/images.jpg/logo/logo.svg" alt="Jubani Design" style="height:92px;display:block;margin:auto;">
+            </div>
+            <ul class="nav-menu">
+                <li><div class="nav-link uppercase" onclick="showPage('punimet')">Punimet</div></li>
+                <li><div class="nav-link uppercase" onclick="showPage('procesi')">Procesi</div></li>
+                <li><div class="nav-link uppercase" onclick="showPage('rreth-nesh')">Rreth Nesh</div></li>
+                <li><div class="nav-link uppercase" onclick="showPage('sherbimet')">Shërbimet</div></li>
+                <li><div class="nav-link uppercase" onclick="showPage('galeria')">Galeria</div></li>
+                <li><div class="nav-link uppercase" onclick="showPage('kontakt')">Kontakt</div></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-nav-link uppercase" onclick="showPage('punimet'); closeMobileMenu()">Punimet</div>
+            <div class="mobile-nav-link uppercase" onclick="showPage('procesi'); closeMobileMenu()">Procesi</div>
+            <div class="mobile-nav-link uppercase" onclick="showPage('rreth-nesh'); closeMobileMenu()">Rreth Nesh</div>
+            <div class="mobile-nav-link uppercase" onclick="showPage('sherbimet'); closeMobileMenu()">Shërbimet</div>
+            <div class="mobile-nav-link uppercase" onclick="showPage('galeria'); closeMobileMenu()">Galeria</div>
+            <div class="mobile-nav-link uppercase" onclick="showPage('kontakt'); closeMobileMenu()">Kontakt</div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-logo uppercase serif">JUBANI DESIGN</h1>
+                <p class="hero-tagline uppercase">Dizajn i Brendshëm Luksoz</p>
+                <div class="hero-cta uppercase" onclick="showPage('punimet')">Shiko Punimet</div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Punimet Page -->
+    <div id="punimet" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Punimet Tona</h1>
+                <p class="page-subtitle">Projekte të përzgjedhura nga "Jubani Design" që tregojnë mjeshtërinë në kuzhina, shkallë, panele multimediale dhe dhoma gjumi. Fokus te materialet natyrore, linja të pastra dhe ndriçim i integruar.</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="masonry-grid">
+                    <div class="masonry-item tall" onclick="showPage('kuzhina-moderne')">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina.jpg" alt="Kuzhina Moderne" class="masonry-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                        <div class="masonry-overlay">
+                            <div class="masonry-content">
+                                <h3 class="masonry-title serif uppercase">Kuzhina Moderne</h3>
+                                <p class="masonry-desc">Fronta të laminuara/finier, linja të drejta, LED i fshehur</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="masonry-item" onclick="showPage('shkalle-druri')">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet.jpg" alt="Shkallë Druri" class="masonry-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                        <div class="masonry-overlay">
+                            <div class="masonry-content">
+                                <h3 class="masonry-title serif uppercase">Shkallë Druri</h3>
+                                <p class="masonry-desc">Faqe anësore të pastra, sistem i integruar i ndriçimit</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="masonry-item wide" onclick="showPage('panel-multimedial')">
+                        <img src="assets/images.jpg/punimet images/panele/panele.jpg" alt="Panel Multimedial" class="masonry-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                        <div class="masonry-overlay">
+                            <div class="masonry-content">
+                                <h3 class="masonry-title serif uppercase">Panel Multimedial</h3>
+                                <p class="masonry-desc">Panel + rafte me LED, kabllo të fshehura, tekstura druri/guri</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="masonry-item" onclick="showPage('dhoma-gjumi')">
+                        <img src="assets/images.jpg/punimet images/dhoma gjumi/dhoma-gjumi.jpg" alt="Dhoma Gjumi" class="masonry-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                        <div class="masonry-overlay">
+                            <div class="masonry-content">
+                                <h3 class="masonry-title serif uppercase">Dhoma Gjumi</h3>
+                                <p class="masonry-desc">Garderoba të integruara, kompozime murale, balancë e dritës së ngrohtë</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="masonry-item" onclick="showPage('doors')">
+                        <img src="assets/images.jpg/punimet images/doors/door.jpg" alt="Doors" class="masonry-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                        <div class="masonry-overlay">
+                            <div class="masonry-content">
+                                <h3 class="masonry-title serif uppercase">Doors</h3>
+                                <p class="masonry-desc">Dyer të personalizuara me finishe premium dhe detaje të sofistikuara</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+    </div>
+
+    <!-- Procesi Page -->
+    <div id="procesi" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Procesi i Dizajnit</h1>
+                <p class="page-subtitle">Nga ideja në kompjuter deri te realizimi në realitet</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <!-- Before/After Comparison -->
+                <div class="comparison-section">
+                    <h2 class="section-title serif uppercase">Nga Skica në Realitet</h2>
+                    <p class="section-subtitle">Shikoni si transformohen skicat dhe dizajnet tona nga kompjuteri në hapësira të vërteta</p>
+                    
+                    <!-- Kitchen Project -->
+                    <div class="comparison-grid">
+                        <div class="comparison-item">
+                            <div class="comparison-header">
+                                <h3 class="comparison-title serif uppercase">Skica në Kompjuter</h3>
+                                <span class="comparison-badge">Dizajn</span>
+                            </div>
+                            <div class="comparison-image">
+                                <img src="assets/images.jpg/punimet images/sketch/sketch.jpg" alt="Kitchen Sketch" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                            </div>
+                        </div>
+                        
+                        <div class="comparison-arrow">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <div class="comparison-header">
+                                <h3 class="comparison-title serif uppercase">Kuzhina e Realizuar</h3>
+                                <span class="comparison-badge reality">Realitet</span>
+                            </div>
+                            <div class="comparison-image">
+                                <img src="assets/images.jpg/punimet images/sketch/reality.jpg" alt="Real Kitchen" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stairs Project -->
+                    <div class="comparison-grid">
+                        <div class="comparison-item">
+                            <div class="comparison-header">
+                                <h3 class="comparison-title serif uppercase">Dizajni i Shkallëve</h3>
+                                <span class="comparison-badge">Skicë</span>
+                            </div>
+                            <div class="comparison-image">
+                                <img src="assets/images.jpg/punimet images/shkallet/shkallet.jpg" alt="Stairs Design" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                            </div>
+                        </div>
+                        
+                        <div class="comparison-arrow">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <div class="comparison-header">
+                                <h3 class="comparison-title serif uppercase">Shkallët e Ndërtuara</h3>
+                                <span class="comparison-badge reality">E Realizuar</span>
+                            </div>
+                            <div class="comparison-image">
+                                <img src="assets/images.jpg/punimet images/shkallet/shkallet1.jpg" alt="Real Stairs" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                            </div>
+                        </div>
+                    </div>
+
+                  
+                    <div class="comparison-grid">
+                        <div class="comparison-item">
+                            <div class="comparison-header">
+                                <h3 class="comparison-title serif uppercase">Plani tjeter Kuzhine</h3>
+                                <span class="comparison-badge">Koncept</span>
+                            </div>
+                            <div class="comparison-image">
+                                <img src="assets/images.jpg/punimet images/sketch/sketch1.jpg" alt="Kitchen Plan" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                            </div>
+                        </div>
+                        
+                        <div class="comparison-arrow">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <div class="comparison-header">
+                                <h3 class="comparison-title serif uppercase">Kuzhina e Gatshme</h3>
+                                <span class="comparison-badge reality">Përfunduar</span>
+                            </div>
+                            <div class="comparison-image">
+                                <img src="assets/images.jpg/punimet images/sketch/reality1.jpg" alt="Real Kitchen" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Media Wall Project -->
+                    <div class="comparison-grid">
+                        <div class="comparison-item">
+                            <div class="comparison-header">
+                                <h3 class="comparison-title serif uppercase">Render 3D</h3>
+                                <span class="comparison-badge">Vizualizim</span>
+                            </div>
+                            <div class="comparison-image">
+                                <img src="assets/images.jpg/punimet images/sketch/sketch2.jpg" alt="3D Render" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                            </div>
+                        </div>
+                        
+                        <div class="comparison-arrow">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </div>
+                        
+                        <div class="comparison-item">
+                            <div class="comparison-header">
+                                <h3 class="comparison-title serif uppercase">Paneli i Instaluar</h3>
+                                <span class="comparison-badge reality">Funksional</span>
+                            </div>
+                            <div class="comparison-image">
+                                <img src="assets/images.jpg/punimet images/panele/panele.jpg" alt="Real Media Wall" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-section">
+                    <div class="cta-button" onclick="showPage('kontakt')">Filloni Projektin Tuaj</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Rreth Nesh Page -->
+    <div id="rreth-nesh" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Rreth Nesh</h1>
+                <p class="page-subtitle">Historia dhe filozofia e Jubani Design</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="assets/images.jpg/logo/logo.svg" alt="Jubani - Dizajner i Brendshëm" class="about-photo" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="about-text">
+                        <h3 class="serif uppercase">Jubani Design</h3>
+                        <p>Me më shumë se 15 vjet përvojë në fushën e dizajnit të brendshëm, Jubani Design është sinonim i elegancës dhe cilësisë së lartë. Ne besojmë se çdo hapësirë ka potencialin të tregojë një histori unike.</p>
+                        <p>Filozofia jonë bazohet në krijimin e ambienteve që reflektojnë personalitetin e klientëve tanë, duke kombinuar funksionalitetin me bukurinë estetike. Çdo projekt është një udhëtim kreativ që rezulton në hapësira të jashtëzakonshme.</p>
+                        <p>Ekipi ynë i specializuar punon me pasion dhe përkushtim për të realizuar vizionin tuaj, duke përdorur materialet më të mira dhe teknikat më të avancuara të dizajnit.</p>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 class="serif uppercase">Misioni Ynë</h3>
+                        <p>Misioni ynë është të transformojmë hapësirat e zakonshme në ambiente të jashtëzakonshme që frymëzojnë dhe ngritin cilësinë e jetës së klientëve tanë.</p>
+                        <p>Ne besojmë në fuqinë e dizajnit për të ndryshuar mënyrën se si njerëzit jetojnë, punojnë dhe ndërveprojnë me hapësirat e tyre.</p>
+                        <p>Çdo projekt është një mundësi për të krijuar diçka të veçantë, duke respektuar nevojat individuale dhe duke ofruar zgjidhje inovative.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Studio Jubani Design" class="about-photo" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Sherbimet Page -->
+    <div id="sherbimet" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Shërbimet Tona</h1>
+                <p class="page-subtitle">Zgjidhje të plota për çdo nevojë dizajni</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🏠</div>
+                        <h3 class="service-title serif uppercase">Dizajn i Brendshëm</h3>
+                        <p class="service-desc">Krijimi i hapësirave të brendshme që reflektojnë stilin dhe personalitetin tuaj unik. Nga koncepti deri te realizimi final.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">🪑</div>
+                        <h3 class="service-title serif uppercase">Mobilje të Personalizuara</h3>
+                        <p class="service-desc">Prodhimi i mobiljeve ekskluzive të dizajnuara posaçërisht për hapësirën tuaj, me materiale të cilësisë së lartë.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3 class="service-title serif uppercase">Konsulencë Dizajni</h3>
+                        <p class="service-desc">Këshillim profesional për të optimizuar dhe transformuar hapësirat ekzistuese me zgjidhje kreative.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">📐</div>
+                        <h3 class="service-title serif uppercase">Planifikim Hapësirash</h3>
+                        <p class="service-desc">Analizë dhe planifikim i detajuar për përdorimin optimal të hapësirës dhe fluksit të lëvizjes.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">💡</div>
+                        <h3 class="service-title serif uppercase">Dizajn Ndriçimi</h3>
+                        <p class="service-desc">Krijimi i koncepteve të ndriçimit që krijojnë atmosferë dhe theksojnë elementet kryesore të hapësirës.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">🎯</div>
+                        <h3 class="service-title serif uppercase">Menaxhim Projekti</h3>
+                        <p class="service-desc">Koordinimi i plotë i projektit nga fillimi deri në fund, duke siguruar cilësi dhe respektim të afateve.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Galeria Page -->
+    <div id="galeria" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Galeria</h1>
+                <p class="page-subtitle">Koleksioni i fotografive nga projektet tona</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet9.jpg" alt="Shkalle" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet10.jpg" alt="Shkalle" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet11.jpg" alt="Shkalle" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina11.jpg" alt="kuzhine" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina12.jpg" alt="kuzhine" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina13.jpg" alt="kuzhine" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/sketch/reality.jpg" alt="kuzhine" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/panele/panele4.png" alt="Panele" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/panele/panele3.jpg" alt="panele" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Kuzhina Moderne Page -->
+    <div id="kuzhina-moderne" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Kuzhina Moderne</h1>
+                <p class="page-subtitle">Fronta të laminuara/finier, linja të drejta, LED i fshehur</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 class="serif uppercase">Dizajn Modern i Kuzhinës</h3>
+                        <p>Kuzhina moderne e Jubani Design karakterizohet nga linja të pastra dhe minimalizëm elegant. Përdorimi i frontave të laminuara dhe finierit krijon një pamje të sofistikuar dhe të qëndrueshme.</p>
+                        <p>Sistemi i ndriçimit LED të integruar siguron një atmosferë të ngrohtë dhe funksionale, duke theksuar elementet kryesore të dizajnit dhe duke krijuar një ambient të përsosur për gatim dhe socializim.</p>
+                        <p>Çdo detaj është menduar me kujdes, nga organizimi i hapësirës deri te zgjedhja e materialeve, për të krijuar një kuzhinë që kombinon bukurinë estetike me funksionalitetin praktik.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina2.jpg" alt="Kuzhina Moderne" class="about-photo" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina1.jpg" alt="Kuzhina 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina3.jpg" alt="Kuzhina 2" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina4.jpg" alt="Kuzhina 3" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina5.jpg" alt="Kuzhina 4" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                     <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina6.jpg" alt="Kuzhina 4" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                     <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina7.jpg" alt="Kuzhina 4" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                     <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina8.jpg" alt="Kuzhina 4" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                     <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina9.jpg" alt="Kuzhina 4" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                     <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/kuzhina/kuzhina10.jpg" alt="Kuzhina 4" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Shkalle Druri Page -->
+    <div id="shkalle-druri" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Shkallë Druri</h1>
+                <p class="page-subtitle">Faqe anësore të pastra, sistem i integruar i ndriçimit</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet1.jpg" alt="Shkallë Druri" class="about-photo" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="about-text">
+                        <h3 class="serif uppercase">Shkallë Elegante nga Druri</h3>
+                        <p>Shkallët e drurit të dizajnuara nga Jubani Design janë më shumë se thjesht një element funksional - ato janë vepra arti që transformojnë hapësirën.</p>
+                        <p>Faqet anësore të pastra dhe linjat minimale krijojnë një pamje moderne dhe elegante, ndërsa sistemi i integruar i ndriçimit LED siguron siguri dhe atmosferë të veçantë.</p>
+                        <p>Çdo shkallë është e punuar me materiale të cilësisë së lartë dhe teknika të avancuara, duke garantuar qëndrueshmëri dhe bukuri që zgjat në kohë.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet2.jpg" alt="Shkallë 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet3.jpg" alt="Shkallë 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet4.jpg" alt="Shkallë 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet5.jpg" alt="Shkallë 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet6.jpg" alt="Shkallë 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet7.jpg" alt="Shkallë 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/shkallet/shkallet8.jpg" alt="Shkallë 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Panel Multimedial Page -->
+    <div id="panel-multimedial" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Panele Dekorative</h1>
+                <p class="page-subtitle">Panel + rafte me LED, kabllo të fshehura, tekstura druri</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 class="serif uppercase">Panele Multimediale Moderne</h3>
+                        <p>Panelet multimediale të Jubani Design kombinojnë teknologjinë e avancuar me dizajnin elegant për të krijuar qendra argëtuese të përsosura.</p>
+                        <p>Sistemi i integruar i LED-eve dhe menaxhimi i fshehur i kabllovave sigurojnë një pamje të pastër dhe profesionale, ndërsa teksturat e drurit dhe gurit shtojnë ngrohtësi dhe karakter.</p>
+                        <p>Çdo panel është i personalizuar sipas nevojave specifike të klientit, duke integruar hapësira për ruajtje, ekrane dhe pajisje teknologjike në një dizajn të harmonizuar.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/images.jpg/punimet images/panele/panele3.jpg" alt="Panel Multimedial" class="about-photo" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/panele/panele2.jpeg" alt="Panel 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/panele/panele1.jpg" alt="Panel 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/panele/panele4.png" alt="Panel 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Dhoma Gjumi Page -->
+    <div id="dhoma-gjumi" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Dhoma Gjumi</h1>
+                <p class="page-subtitle">Garderoba të integruara, kompozime murale, balancë e dritës së ngrohtë</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="assets/images.jpg/punimet images/dhoma gjumi/dhomagjumi3.jpg" alt="Dhoma Gjumi" class="about-photo" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="about-text">
+                        <h3 class="serif uppercase">Dhoma Gjumi Luksoze</h3>
+                        <p>Dhomat e gjumit të dizajnuara nga Jubani Design janë oaze qetësie dhe elegance, ku çdo element është menduar për të krijuar një ambient relaksues dhe të sofistikuar.</p>
+                        <p>Garderobat e integruara optimizojnë hapësirën dhe ofrojnë zgjidhje praktike ruajtjeje, ndërsa kompozimet murale shtojnë karakter dhe personalitet në dhomë.</p>
+                        <p>Balanca e përsosur e dritës së ngrohtë krijon një atmosferë të qetë dhe të ftuar, ideale për pushim dhe rigjenerim.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/dhoma gjumi/dhomagjumi2.jpg" alt="Dhoma 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/dhoma gjumi/dhomagjumi4.jpg" alt="Dhoma 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/dhoma gjumi/dhomagjumi5.png" alt="Dhoma 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/dhoma gjumi/dhomagjumi1.jpg" alt="Dhoma 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Doors Page -->
+    <div id="doors" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Doors</h1>
+                <p class="page-subtitle">Dyer të personalizuara me finishe premium dhe detaje të sofistikuara</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 class="serif uppercase">Dyer të Personalizuara</h3>
+                        <p>Dyert e dizajnuara nga Jubani Design janë më shumë se thjesht elemente funksionale - ato janë deklarata stili që përcaktojnë karakterin e hapësirës.</p>
+                        <p>Me finishe premium dhe detaje të sofistikuara, çdo derë është e krijuar për të reflektuar personalitetin unik të klientit dhe për t'u integruar përsosur me dizajnin e përgjithshëm.</p>
+                        <p>Nga materialet e zgjedhura me kujdes deri te teknikat e punimit artizanal, çdo derë është një vepër arti që kombinon bukurinë estetike me funksionalitetin e përsosur.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/images.jpg/punimet images/doors/door.jpg" alt="Doors" class="about-photo" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/doors/door1.png" alt="Door 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/doors/door2.png" alt="Door 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/doors/door3.png" alt="Door 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/images.jpg/punimet images/doors/door4.png" alt="Door 1" class="gallery-image" loading="lazy" onerror="this.src=''; this.alt='Image failed to load'; this.style.display='none';">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Kontakt Page -->
+    <div id="kontakt" class="page">
+        <div class="page-header">
+            <div class="page-header-content">
+                <h1 class="page-title uppercase serif">Na Kontaktoni</h1>
+                <p class="page-subtitle">Filloni udhëtimin tuaj drejt hapësirës së ëndrrave</p>
+            </div>
+        </div>
+        
+        <section class="section">
+            <div class="container">
+                <div class="contact-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" class="form-input" placeholder=" " required>
+                            <label class="form-label">Emri dhe Mbiemri</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" class="form-input" placeholder=" " required>
+                            <label class="form-label">Email Adresa</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" class="form-input" placeholder=" ">
+                            <label class="form-label">Numri i Telefonit</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="project_type" class="form-input" placeholder=" ">
+                            <label class="form-label">Lloji i Projektit</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="budget" class="form-input" placeholder=" ">
+                            <label class="form-label">Buxheti i Planifikuar</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" class="form-input" rows="5" placeholder=" " required></textarea>
+                            <label class="form-label">Përshkrimi i Projektit</label>
+                        </div>
+                        <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                            <button type="submit" class="submit-btn uppercase" style="flex: 1;">Dërgo me Email</button>
+                            <button type="button" class="submit-btn uppercase" style="flex: 1; background: #25D366;" onclick="sendWhatsApp()">Dërgo me WhatsApp</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Brand Section -->
+            <div class="footer-brand">
+                <div class="footer-logo uppercase serif" onclick="showPage('home')" style="cursor: pointer;">
+                    <img src="assets/images.jpg/logo/logo.svg" alt="Jubani Design" style="height:150px;display:block;margin:auto;">
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="footer-contact">
+                <h3 class="footer-section-title uppercase serif">Na Kontaktoni</h3>
+                
+
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <span>Shkodër, Shqipëri</span>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+                        </svg>
+                    </div>
+                    <a href="https://wa.me/355693722382" target="_blank" rel="noopener noreferrer" class="contact-link">🇦🇱 +355 69 3722382</a>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+                        </svg>
+                    </div>
+                    <a href="https://wa.me/393534603203<" target="_blank" rel="noopener noreferrer" class="contact-link">🇮🇹 +39 353 4603203</a>
+                </div>
+                    
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/>
+                        </svg>
+                    </div>
+                    <a href="https://wa.me/38269462526" target="_blank" rel="noopener noreferrer" class="contact-link">🇲🇪 +382 69 462526</a>
+                </div>
+            </div>
+
+            <!-- Social Section -->
+            <div class="footer-social">
+                <h3 class="footer-section-title uppercase serif">Na Ndiqni</h3>
+                <div class="social-links">
+                    <a href="mailto:jubanidesign@gmail.com" class="social-link" aria-label="Email">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/jubani_design?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                </div>
+                <p class="footer-description">
+                    Ndiqni projektet tona të fundit dhe merrni frymëzim për hapësirën tuaj të ardhshme.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-text">© 2024 Jubani Design. Të gjitha të drejtat e rezervuara.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
