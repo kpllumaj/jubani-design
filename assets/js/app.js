@@ -133,7 +133,7 @@
             
             // Prepare email data
             const emailData = {
-                to_email: 'info@jubanidesign.com', // Replace with your actual email
+                to_email: 'pllumajemiljano@gmail.com', // Replace with your actual email
                 from_name: name,
                 from_email: email,
                 phone: phone || 'Nuk është dhënë',
@@ -243,7 +243,7 @@
             const encodedMessage = encodeURIComponent(whatsappMessage);
             
             // WhatsApp number (replace with your actual number)
-            const whatsappNumber = '38349123456';
+            const whatsappNumber = '355693722382';
             
             // Create WhatsApp URL
             const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
