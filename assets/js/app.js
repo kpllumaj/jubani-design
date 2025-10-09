@@ -133,7 +133,7 @@
             
             // Prepare email data
             const emailData = {
-                to_email: 'pllumajemiljano@gmail.com', // Replace with your actual email
+                to_email: 'jubanidesign@gmail.com', // Replace with your actual email
                 from_name: name,
                 from_email: email,
                 phone: phone || 'Nuk është dhënë',
@@ -307,41 +307,3 @@
             // Set home as active nav link initially
             document.querySelector('.nav-link').classList.add('active');
         });
-
-       function sendWhatsApp() {
-  const formData = validateForm();
-  if (!formData) return;
-
-  const { budget, message } = formData;
-  const fullMessage = `Pershendetje! Kam nje projekt me buxhetin: ${budget}. 
-  Detajet e projektit: ${message}`;
-
-  const phoneNumber = "355693722382";
-  const encodedMessage = encodeURIComponent(fullMessage);
-  const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
-
-  window.open(whatsappURL, "_blank");
-}
-
-function sendEmail() {
-  const formData = validateForm();
-  if (!formData) return;
-
-  const { budget, message } = formData;
-  const subject = encodeURIComponent("Projekt i ri nga faqja Jubani Design");
-  const body = encodeURIComponent(`Buxheti i Planifikuar: ${budget}\n\nPërshkrimi i Projektit:\n${message}`);
-  const mailtoLink = `mailto:jubanidesign@gmail.com?subject=${subject}&body=${body}`;
-
-  window.location.href = mailtoLink;
-}
-
-function validateForm() {
-  const budget = document.querySelector('input[name="budget"]').value.trim();
-  const message = document.querySelector('textarea[name="message"]').value.trim();
-
-  if (!budget || !message) {
-    alert("Ju lutem plotësoni të gjitha fushat para se të dërgoni.");
-    return false; // stop execution if empty
-  }
-  return { budget, message }; // return values if everything is filled
-}
