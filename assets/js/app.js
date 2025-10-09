@@ -330,7 +330,7 @@ function sendEmail() {
   const { budget, message } = formData;
   const subject = encodeURIComponent("Projekt i ri nga faqja Jubani Design");
   const body = encodeURIComponent(`Buxheti i Planifikuar: ${budget}\n\nPërshkrimi i Projektit:\n${message}`);
-  const mailtoLink = `mailto:pllumajemiljano@gmail.com?subject=${subject}&body=${body}`;
+  const mailtoLink = `mailto:jubanidesign@gmail.com?subject=${subject}&body=${body}`;
 
   window.location.href = mailtoLink;
 }
