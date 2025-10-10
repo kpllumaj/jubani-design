@@ -144,7 +144,7 @@
             };
             
             // Send email using EmailJS
-            emailjs.send('service_jubani', 'template_contact', emailData)
+            emailjs.send('service_qz3kuxn', 'template_2bzr56r', emailData)
                 .then(function(response) {
                     console.log('Email sent successfully:', response);
                     
@@ -300,10 +300,4 @@
             if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
                 closeMobileMenu();
             }
-        });
-
-        // Initialize page
-        document.addEventListener('DOMContentLoaded', function() {
-            // Set home as active nav link initially
-            document.querySelector('.nav-link').classList.add('active');
         });

@@ -12,6 +12,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 </head>
 <body>
+
     <!-- Loading Screen -->
     <div class="loading-screen">
         <div class="logo-animation uppercase">JUBANI DESIGN</div>
@@ -20,7 +21,7 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-logo " onclick="showPage('home')">
+             <div class="nav-logo " onclick="showPage('home')">
                 <img src="assets/images.jpg/logo/logo.svg" alt="Jubani Design" style="height:92px;display:block;margin:auto;">
             </div>
             <ul class="nav-menu">
@@ -751,6 +752,13 @@
             <p class="footer-text">© 2024 Jubani Design. Të gjitha të drejtat e rezervuara.</p>
         </div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("ks5gKwZlPXFMVihji"); // replace with your EmailJS public key
+  })();
+</script>
+
 
     <script src="assets/js/app.js"></script>
 </body>
